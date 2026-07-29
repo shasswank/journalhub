@@ -4,7 +4,7 @@ JournalHub is a Full Stack blogging platform designed to allow authors to publis
 
 ## Project Overview
 
-Built as a final-year engineering student project, JournalHub showcases a solid understanding of fundamental full-stack web development principles. It purposely avoids over-engineering (no ORMs, no overly complex abstractions) and focuses on raw SQL queries, clean API routes, and a responsive frontend.
+Built as a  engineering student project, JournalHub showcases a solid understanding of fundamental full-stack web development principles. It purposely avoids over-engineering (no ORMs, no overly complex abstractions) and focuses on raw SQL queries, clean API routes, and a responsive frontend.
 
 ## Features
 
